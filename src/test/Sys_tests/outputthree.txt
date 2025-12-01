@@ -1,0 +1,37 @@
+Please enter an expression
+10.0
+Please enter an expression
+Variables cleared
+Please enter an expression
+2.0
+Please enter an expression
+1.0 + x
+Please enter an expression
+1.0
+Please enter an expression
+3.0
+Please enter an expression
+3.0
+Please enter an expression
+4.0
+Please enter an expression
+42.0
+Please enter an expression
+Please define your function (when finished write 'end' on new line):
+Please define your function (when finished write 'end' on new line):
+Please define your function (when finished write 'end' on new line):
+Function factorial has been successfully added
+Please enter an expression
+40320.0
+Please enter an expression
+Please define your function (when finished write 'end' on new line):
+Please define your function (when finished write 'end' on new line):
+Please define your function (when finished write 'end' on new line):
+Please define your function (when finished write 'end' on new line):
+Function gcd has been successfully added
+Please enter an expression
+13.0
+Please enter an expression
+Total amount of input statements: 13
+ Successfull evalutations: 13
+ Fully evaluated: 9

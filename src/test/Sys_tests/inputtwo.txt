@@ -1,0 +1,6 @@
+Sin(x)
+Sin(0)=x
+Cos(x)
+Log(1)
+Neg(1)
+Quit

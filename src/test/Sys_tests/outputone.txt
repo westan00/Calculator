@@ -1,0 +1,28 @@
+Please enter an expression
+3.0
+Please enter an expression
+3.0 + y
+Please enter an expression
+(z + 2.0) = y
+Please enter an expression
+3.0
+Please enter an expression
+Please enter an expression
+Please enter an expression
+f + 6.0
+Please enter an expression
+6.0
+Please enter an expression
+6.0
+Please enter an expression
+f
+Please enter an expression
+3.0
+Please enter an expression
+f + 9.0
+Please enter an expression
+[Variables: g = 6.0, x = 3.0, y = z + 2.0, z = 3.0, ]
+Please enter an expression
+Total amount of input statements: 11
+ Successfull evalutations: 11
+ Fully evaluated: 5
